@@ -1,0 +1,11 @@
+workflows:
+  ios-workflow:
+    name: Build iOS
+    environment:
+      ios_signing:
+        distribution_type: development
+        bundle_identifier: com.udin.settings
+
+    scripts:
+      - name: Build
+        script: echo "build"
